@@ -1,0 +1,11 @@
+*.log
+*.key
+*.pem
+.env*
+*.iso
+*.img
+*.qcow2
+/builds/
+/logs/
+.venv/
+__pycache__/
